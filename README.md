@@ -52,6 +52,6 @@ Available for contract and consulting engagements, including short fixed-scope e
 
 ## Contact
 
-- Email: [fedor@fedorc.com](mailto:fedor@fedorc.com)
+- Email: [hello@fedorc.com](mailto:hello@fedorc.com)
 - LinkedIn: [Fedor Chervyakov](https://www.linkedin.com/in/fedor-chervyakov)
 - GitHub: [github.com/FedorChervyakov](https://github.com/FedorChervyakov)
