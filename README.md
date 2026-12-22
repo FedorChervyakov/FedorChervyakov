@@ -1,10 +1,4 @@
-<!--
-Draft for the GitHub profile repository README.md:
-create a public repository named FedorChervyakov/FedorChervyakov and place this file there.
-Before publishing, replace [email], [Telegram], and [LinkedIn] with your actual contacts (or remove links you don't want public).
--->
-
-# Hi, I'm Fedor
+# Hi! I'm Fedor
 
 **Embedded systems and electronics engineer. I investigate and fix difficult problems across hardware, firmware, and software.**
 
